@@ -2,7 +2,6 @@ from pathlib import Path
 
 import pandas as pd
 import streamlit as st
-import matplotlib.pyplot as plt
 from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 
